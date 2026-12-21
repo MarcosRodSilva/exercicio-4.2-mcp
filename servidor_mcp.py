@@ -1,3 +1,7 @@
+import logging
+
+logging.disable(logging.INFO)
+
 import json
 import httpx
 from mcp.server.fastmcp import FastMCP

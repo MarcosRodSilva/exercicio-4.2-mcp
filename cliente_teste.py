@@ -1,3 +1,7 @@
+import logging
+
+logging.disable(logging.INFO)
+
 import asyncio
 import json
 import sys
